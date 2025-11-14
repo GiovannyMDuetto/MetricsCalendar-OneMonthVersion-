@@ -47,7 +47,7 @@ const DAY_INDICATORS = Array.from({ length: 31 }, (_, i) => {
 
 // Days with anomalies - these will have the teal pulsing background
 // Strategically chosen days for visual impact (including weekends and mid-week)
-const ANOMALY_DAYS = [3, 7, 14, 21, 28];
+const ANOMALY_DAYS = [7, 14, 28];
 
 // Metric dropdown options
 const METRIC_OPTIONS = [
@@ -254,7 +254,7 @@ function IndicatorFilterBar({
         onClick={() => setShowNotes(!showNotes)}
         label="Notes"
       >
-        <div className="w-[8.49px] h-[8.49px] bg-[#AF75D9] transform rotate-45" />
+        <div className="w-[6px] h-[6px] bg-[#AF75D9] transform rotate-45" />
       </FilterButton>
 
       {/* Row 2 */}
@@ -275,7 +275,7 @@ function IndicatorFilterBar({
         <motion.div
           className="w-[6px] h-[6px] rounded-full bg-[#00ACC1]"
           animate={{ opacity: [0.4, 1, 0.4], scale: [0.9, 1.2, 0.9] }}
-          transition={{ duration: 1, repeat: Infinity, ease: 'easeInOut' }}
+          transition={{ duration: 0.8, repeat: Infinity, ease: 'easeInOut' }}
         />
       </FilterButton>
     </div>
@@ -423,7 +423,7 @@ function DatePickerDay({
               <div className="w-[6px] h-[6px] bg-[#2D64E8] rounded-full" />
             )}
             {showIndicators && hasNote && showNotes && (
-              <div className="w-[8.49px] h-[8.49px] bg-[#AF75D9] transform rotate-45" />
+              <div className="w-[6px] h-[6px] bg-[#AF75D9] transform rotate-45" />
             )}
             {showIndicators && hasRestriction && showRestrictions && (
               <div className="w-[6px] h-[6px] bg-[#FF9800] rounded-full" />
